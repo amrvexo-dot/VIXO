@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="الموقع الرسمي لـ VEXO - استوديو إبداعي لعرض الأعمال والخدمات والمشاريع.">
+    <meta name="author" content="VEXO">
+
+    <title>VEXO | Creative Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .vex-logo .logo-text {
+            font-family: "Montserrat", sans-serif;
+            font-weight: 800;
+            letter-spacing: 4px;
+            color: var(--primary);
+        }
+
+        .company-logo-frame {
+            display: flex !important;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--surface);
+            padding: 40px !important;
+        }
+
+        .vexo-hero-logo {
+            font-family: "Montserrat", sans-serif;
+            font-size: clamp(48px, 8vw, 86px);
+            font-weight: 800;
+            letter-spacing: 10px;
+            color: var(--primary);
+            line-height: 1;
+            text-align: center;
+        }
+
+        .vexo-hero-subtitle {
+            font-family: "Montserrat", sans-serif;
+            color: var(--accent);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 5px;
+            margin-left: 5px;
+        }
+
+        body.dark-mode .vex-logo .logo-text {
+            color: var(--primary);
+        }
+
+        @media (max-width: 600px) {
+            .vexo-hero-logo {
+                font-size: 48px;
+                letter-spacing: 6px;
+            }
+        }
+    
+        .company-logo-frame {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            background: #000 !important;
+            padding: 0 !important;
+            overflow: hidden;
+        }
+
+        .vexo-real-logo {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 0 !important;
+        }
+    </style>
+
+
+<style>
+.form-message {
+    margin-top: 15px;
+    min-height: 24px;
+    font-weight: 700;
+}
+.form-message.success { color: #16a34a; }
+.form-message.error { color: #dc2626; }
+.form-submit:disabled { opacity: .7; cursor: wait; }
+</style>
+
+</head>
+
+<body>
+
+<!-- =========================
+     PRELOADER
+========================= -->
+<div class="preloader">
+    <div class="loader"></div>
+</div>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+<header class="header" id="header">
+
+    <div class="container nav-container">
+
+        <a href="#home" class="logo vex-logo" aria-label="VEXO">
+            <span class="logo-text">V E X O</span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="#home" class="nav-link active">الرئيسية</a>
+            <a href="#about" class="nav-link">من أنا</a>
+            <a href="#company" class="nav-link">الشركة</a>
+            <a href="#services" class="nav-link">الخدمات</a>
+            <a href="#portfolio" class="nav-link">الأعمال</a>
+            <a href="#contact" class="nav-link">تواصل معي</a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <button class="theme-toggle" id="themeToggle" aria-label="تغيير الوضع">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="#contact" class="nav-cta">
+                ابدأ مشروعك
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+<section class="hero" id="home">
+
+    <div class="hero-bg-shape shape-one"></div>
+    <div class="hero-bg-shape shape-two"></div>
+
+    <div class="container hero-container">
+
+        <div class="hero-content reveal">
+
+            <div class="hero-badge">
+                <span class="status-dot"></span>
+                متاح لمشاريع جديدة
+            </div>
+
+            <p class="hero-small-title">
+                مصمم إبداعي ومؤسس
+            </p>
+
+            <h1>
+                أحوّل الأفكار إلى
+                <span>تجارب بصرية</span>
+                لا تُنسى.
+            </h1>
+
+            <p class="hero-description">
+                أساعد العلامات التجارية والأشخاص على بناء هوية بصرية
+                قوية وتصميم منتجات وأعمال رقمية تجمع بين الإبداع،
+                البساطة والاحترافية.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#portfolio" class="btn btn-primary">
+                    شاهد أعمالي
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    تواصل معي
+                </a>
+
+            </div>
+
+            <div class="hero-socials">
+
+                <span>تابعني</span>
+
+                <a href="https://www.instagram.com/1_v_e_x_o" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/share/1ENKnPUeFq/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.tiktok.com/@1_v_e_x_o" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://wa.me/201288012456" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="mailto:ameelsaed@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-image-wrapper reveal">
+
+            <div class="hero-image-frame company-logo-frame">
+                <img src="./images/logo.jpg" alt="VEXO Logo" class="vexo-real-logo">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     BRANDS
+========================= -->
+<section class="brands-section">
+
+    <div class="container">
+
+        <p class="brands-title">
+            عملت مع علامات تجارية وأشخاص رائعين
+        </p>
+
+        <div class="brands">
+
+            <span>MONO</span>
+            <span>VERTEX</span>
+            <span>NOVA</span>
+            <span>STUDIO X</span>
+            <span>ORBIT</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+<section class="section about-section" id="about">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-number">01</span>
+
+            <div>
+                <p class="eyebrow">تعرف عليّ</p>
+
+                <h2>
+                    التصميم بالنسبة لي
+                    <span>قصة.</span>
+                </h2>
+            </div>
+
+        </div>
+
+
+        <div class="about-grid">
+
+            <div class="about-image reveal">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=85"
+                    alt="العمل داخل الاستوديو"
+                >
+
+                <div class="image-label">
+                    <span>Creative Studio</span>
+                    <strong>EST. 2018</strong>
+                </div>
+
+            </div>
+
+
+            <div class="about-content reveal">
+
+                <p class="large-text">
+                    أنا عمرو، مصمم بصري متخصص في بناء الهويات
+                    والتجارب التي تجعل العلامات التجارية مختلفة.
+                </p>
+
+                <p>
+                    بدأت رحلتي في التصميم من شغف بسيط بتحويل الأفكار
+                    إلى صور، ومع مرور السنوات أصبح هذا الشغف
+                    عملي ورسالة أقدمها لكل مشروع أعمل عليه.
+                </p>
+
+                <p>
+                    أؤمن أن التصميم الجيد ليس مجرد شكل جميل،
+                    بل هو وسيلة للتواصل وبناء الثقة وترك انطباع
+                    يستمر في ذهن العميل.
+                </p>
+
+                <div class="about-stats">
+
+                    <div>
+                        <strong>100+</strong>
+                        <span>مشروع</span>
+                    </div>
+
+                    <div>
+                        <strong>45+</strong>
+                        <span>عميل</span>
+                    </div>
+
+                    <div>
+                        <strong>05+</strong>
+                        <span>سنوات خبرة</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     COMPANY
+========================= -->
+<section class="section company-section" id="company">
+
+    <div class="container">
+
+        <div class="company-grid">
+
+            <div class="company-content reveal">
+
+                <p class="eyebrow">عن الشركة</p>
+
+                <h2>
+                    أكثر من مجرد
+                    <span>استوديو تصميم.</span>
+                </h2>
+
+                <p>
+                    تأسست شركة V E X O بهدف إنشاء مساحة تجمع
+                    بين التصميم والاستراتيجية والإبداع لبناء علامات
+                    تجارية لديها حضور قوي في السوق.
+                </p>
+
+                <p>
+                    نعمل مع الشركات الناشئة والعلامات التجارية
+                    والأفراد لتحويل الأفكار إلى هويات ومنتجات
+                    وتجارب بصرية متكاملة.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    تحدث معنا
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+            </div>
+
+
+            <div class="company-visual reveal">
+
+                <div class="company-card card-main">
+
+                    <span class="card-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </span>
+
+                    <h3>Creative Thinking</h3>
+
+                    <p>
+                        أفكار جديدة وحلول تصميم مختلفة لكل مشروع.
+                    </p>
+
+                </div>
+
+
+                <div class="company-card card-small">
+
+                    <span class="card-icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </span>
+
+                    <h3>Brand Identity</h3>
+
+                </div>
+
+
+                <div class="company-card card-small second">
+
+                    <span class="card-icon">
+                        <i class="fa-solid fa-cube"></i>
+                    </span>
+
+                    <h3>Digital Design</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SERVICES
+========================= -->
+<section class="section services-section" id="services">
+
+    <div class="container">
+
+        <div class="section-heading centered reveal">
+
+            <p class="eyebrow">ماذا أقدم؟</p>
+
+            <h2>
+                خدمات مصممة
+                <span>لتصنع فرقًا.</span>
+            </h2>
+
+            <p>
+                من الفكرة الأولى وحتى إطلاق المشروع، أقدم حلولًا
+                تصميمية متكاملة تساعدك على الظهور بشكل احترافي.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <article class="service-card reveal">
+
+                <span class="service-number">01</span>
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-bezier-curve"></i>
+                </div>
+
+                <h3>الهوية البصرية</h3>
+
+                <p>
+                    تصميم هوية متكاملة تعبر عن شخصية علامتك التجارية
+                    وتبني حضورًا قويًا.
+                </p>
+
+                <a href="#contact">
+                    اكتشف المزيد
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+            </article>
+
+
+            <article class="service-card reveal">
+
+                <span class="service-number">02</span>
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-box-open"></i>
+                </div>
+
+                <h3>تصميم المنتجات</h3>
+
+                <p>
+                    تصميم المنتجات والتغليف بطريقة تجمع بين
+                    الوظيفة والجمال.
+                </p>
+
+                <a href="#contact">
+                    اكتشف المزيد
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+            </article>
+
+
+            <article class="service-card reveal">
+
+                <span class="service-number">03</span>
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-display"></i>
+                </div>
+
+                <h3>التصميم الرقمي</h3>
+
+                <p>
+                    تصميم مواقع وتجارب رقمية حديثة تركز على المستخدم
+                    وتحقق أهداف المشروع.
+                </p>
+
+                <a href="#contact">
+                    اكتشف المزيد
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+            </article>
+
+
+            <article class="service-card reveal">
+
+                <span class="service-number">04</span>
+
+                <div class="service-icon">
+                    <i class="fa-solid fa-bullhorn"></i>
+                </div>
+
+                <h3>المحتوى الإبداعي</h3>
+
+                <p>
+                    تصميم محتوى بصري احترافي للسوشيال ميديا
+                    والحملات الإعلانية.
+                </p>
+
+                <a href="#contact">
+                    اكتشف المزيد
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PORTFOLIO
+========================= -->
+<section class="section portfolio-section" id="portfolio">
+
+    <div class="container">
+
+        <div class="portfolio-header reveal">
+
+            <div>
+                <p class="eyebrow">أحدث الأعمال</p>
+                <h2>
+                    مجموعة من
+                    <span>مشاريعي.</span>
+                </h2>
+            </div>
+
+            <p>
+                مجموعة مختارة من المشاريع التي تعكس أسلوبي
+                في التصميم وطريقة تفكيري.
+            </p>
+
+        </div>
+
+        <div class="filter-buttons reveal">
+
+            <button class="filter-btn active" data-filter="all">الكل</button>
+            <button class="filter-btn" data-filter="branding">هوية بصرية</button>
+            <button class="filter-btn" data-filter="product">منتجات</button>
+            <button class="filter-btn" data-filter="digital">رقمي</button>
+
+        </div>
+
+        <div class="portfolio-grid">
+
+            <article class="portfolio-item large reveal" data-category="branding">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-01.jpg"
+                        alt="مشروع 01"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>هوية بصرية</span>
+                        <h3>مشروع 01</h3>
+                        <button class="view-project"
+                                data-title="مشروع 01"
+                                data-category="هوية بصرية"
+                                data-image="images/project-01.jpg"
+                                aria-label="عرض مشروع 01">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item reveal" data-category="product">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-02.jpg"
+                        alt="مشروع 02"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>تصميم منتجات</span>
+                        <h3>مشروع 02</h3>
+                        <button class="view-project"
+                                data-title="مشروع 02"
+                                data-category="تصميم منتجات"
+                                data-image="images/project-02.jpg"
+                                aria-label="عرض مشروع 02">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item reveal" data-category="digital">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-03.jpg"
+                        alt="مشروع 03"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>تصميم رقمي</span>
+                        <h3>مشروع 03</h3>
+                        <button class="view-project"
+                                data-title="مشروع 03"
+                                data-category="تصميم رقمي"
+                                data-image="images/project-03.jpg"
+                                aria-label="عرض مشروع 03">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item reveal" data-category="branding">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-04.jpg"
+                        alt="مشروع 04"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>هوية بصرية</span>
+                        <h3>مشروع 04</h3>
+                        <button class="view-project"
+                                data-title="مشروع 04"
+                                data-category="هوية بصرية"
+                                data-image="images/project-04.jpg"
+                                aria-label="عرض مشروع 04">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item large reveal" data-category="product">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-05.jpg"
+                        alt="مشروع 05"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>تصميم منتجات</span>
+                        <h3>مشروع 05</h3>
+                        <button class="view-project"
+                                data-title="مشروع 05"
+                                data-category="تصميم منتجات"
+                                data-image="images/project-05.jpg"
+                                aria-label="عرض مشروع 05">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item reveal" data-category="digital">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-06.jpg"
+                        alt="مشروع 06"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>تصميم رقمي</span>
+                        <h3>مشروع 06</h3>
+                        <button class="view-project"
+                                data-title="مشروع 06"
+                                data-category="تصميم رقمي"
+                                data-image="images/project-06.jpg"
+                                aria-label="عرض مشروع 06">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item reveal" data-category="branding">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-07.jpg"
+                        alt="مشروع 07"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>هوية بصرية</span>
+                        <h3>مشروع 07</h3>
+                        <button class="view-project"
+                                data-title="مشروع 07"
+                                data-category="هوية بصرية"
+                                data-image="images/project-07.jpg"
+                                aria-label="عرض مشروع 07">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-item reveal" data-category="digital">
+                <div class="portfolio-image">
+                    <img
+                        src="images/project-08.jpg"
+                        alt="مشروع 08"
+                        loading="lazy"
+                    >
+                    <div class="portfolio-overlay">
+                        <span>تصميم إعلاني</span>
+                        <h3>مشروع 08</h3>
+                        <button class="view-project"
+                                data-title="مشروع 08"
+                                data-category="تصميم إعلاني"
+                                data-image="images/project-08.jpg"
+                                aria-label="عرض مشروع 08">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PROCESS
+========================= -->
+<section class="section process-section">
+
+    <div class="container">
+
+        <div class="section-heading centered reveal">
+
+            <p class="eyebrow">طريقة العمل</p>
+
+            <h2>
+                من الفكرة إلى
+                <span>النتيجة.</span>
+            </h2>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <div class="process-step reveal">
+
+                <span>01</span>
+
+                <i class="fa-solid fa-comments"></i>
+
+                <h3>نستمع</h3>
+
+                <p>
+                    نفهم فكرتك، أهدافك والجمهور الذي تستهدفه.
+                </p>
+
+            </div>
+
+
+            <div class="process-line"></div>
+
+
+            <div class="process-step reveal">
+
+                <span>02</span>
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <h3>نبتكر</h3>
+
+                <p>
+                    نحول المعلومات إلى أفكار واتجاهات إبداعية.
+                </p>
+
+            </div>
+
+
+            <div class="process-line"></div>
+
+
+            <div class="process-step reveal">
+
+                <span>03</span>
+
+                <i class="fa-solid fa-pen-ruler"></i>
+
+                <h3>نصمم</h3>
+
+                <p>
+                    نبني التصميم ونطور التفاصيل حتى نصل للنتيجة.
+                </p>
+
+            </div>
+
+
+            <div class="process-line"></div>
+
+
+            <div class="process-step reveal">
+
+                <span>04</span>
+
+                <i class="fa-solid fa-rocket"></i>
+
+                <h3>نطلق</h3>
+
+                <p>
+                    يصبح مشروعك جاهزًا للظهور أمام الجمهور.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TESTIMONIAL
+========================= -->
+<section class="section testimonial-section">
+
+    <div class="container">
+
+        <div class="testimonial reveal">
+
+            <div class="quote-icon">
+                <i class="fa-solid fa-quote-right"></i>
+            </div>
+
+            <p class="testimonial-text">
+                "التجربة مع عمرو كانت مختلفة تمامًا. لم يكن مجرد
+                مصمم ينفذ ما نطلبه، بل ساعدنا على فهم علامتنا
+                التجارية وإظهارها بالشكل الصحيح."
+            </p>
+
+            <div class="client">
+
+                <div class="client-avatar">
+                    M
+                </div>
+
+                <div>
+                    <strong>محمد علي</strong>
+                    <span>Founder — Nova</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+<section class="section contact-section" id="contact">
+
+    <div class="container">
+
+        <div class="contact-wrapper">
+
+            <div class="contact-info reveal">
+
+                <p class="eyebrow">لنعمل معًا</p>
+
+                <h2>
+                    لديك فكرة؟
+                    <span>لنحولها إلى واقع.</span>
+                </h2>
+
+                <p>
+                    أخبرني عن مشروعك، وسأتواصل معك لمناقشة التفاصيل
+                    والخطوات القادمة.
+                </p>
+
+
+                <div class="contact-details">
+
+                    <a href="mailto:ameelsaed@gmail.com">
+                        <span class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </span>
+
+                        <div>
+                            <small>البريد الإلكتروني</small>
+                            <strong>ameelsaed@gmail.com</strong>
+                        </div>
+                    </a>
+
+
+                    <a href="tel:+201000000000">
+                        <span class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </span>
+
+                        <div>
+                            <small>الهاتف</small>
+                            <strong>+20 1288012456</strong>
+                        </div>
+                    </a>
+
+
+                    <div>
+                        <span class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </span>
+
+                        <div>
+                            <small>الموقع</small>
+                            <strong>الاسكندريه، مصر</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-socials">
+
+                    <a href="https://www.instagram.com/1_v_e_x_o" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1ENKnPUeFq/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@1_v_e_x_o" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                    <a href="https://wa.me/201288012456" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://wa.me/201288012456" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="mailto:ameelsaed@gmail.com" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <form class="contact-form reveal" id="contactForm"
+      action="https://formsubmit.co/ajax/ameelsaed@gmail.com"
+      method="POST">
+
+                <input type="hidden" name="_subject" value="رسالة جديدة من موقع VEXO">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="text" name="_honey" style="display:none">
+
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">الاسم</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="اكتب اسمك"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">البريد الإلكتروني</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="service">نوع المشروع</label>
+
+                    <select id="service" name="service">
+
+                        <option value="">اختر الخدمة</option>
+                        <option value="branding">هوية بصرية</option>
+                        <option value="product">تصميم منتجات</option>
+                        <option value="digital">تصميم رقمي</option>
+                        <option value="social">محتوى سوشيال ميديا</option>
+                        <option value="other">أخرى</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">رسالتك</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="اكتب تفاصيل مشروعك..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn btn-primary form-submit">
+
+                    إرسال الرسالة
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                </button>
+
+                <p class="form-message" id="formMessage"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-top">
+
+            <a href="#home" class="logo vex-logo" aria-label="VEXO">
+                <span class="logo-text">V E X O</span>
+            </a>
+
+
+            <p>
+                نصنع أفكارًا جميلة، هويات قوية وتجارب لا تُنسى.
+            </p>
+
+
+            <div class="footer-socials">
+
+                <a href="https://www.instagram.com/1_v_e_x_o" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.facebook.com/share/1ENKnPUeFq/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.tiktok.com/@1_v_e_x_o" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://wa.me/201288012456" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="mailto:ameelsaed@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> VEXO.
+                جميع الحقوق محفوظة.
+            </p>
+
+            <a href="#home">
+                العودة للأعلى
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     PROJECT MODAL
+========================= -->
+<div class="project-modal" id="projectModal">
+
+    <div class="modal-overlay"></div>
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modalClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <img id="modalImage" src="" alt="Project">
+
+        <div class="modal-info">
+
+            <span id="modalCategory"></span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p>
+                مشروع إبداعي تم تطويره بعناية لخلق تجربة بصرية
+                مميزة ومتناسقة مع هوية العلامة التجارية.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     BACK TO TOP
+========================= -->
+<button class="back-to-top" id="backToTop">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("contactForm");
+    const messageBox = document.getElementById("formMessage");
+    const submitButton = form.querySelector(".form-submit");
+
+    form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        const originalText = submitButton.innerHTML;
+        submitButton.disabled = true;
+        submitButton.innerHTML = 'جاري الإرسال... <i class="fa-solid fa-spinner fa-spin"></i>';
+
+        messageBox.textContent = "";
+        messageBox.className = "form-message";
+
+        const formData = new FormData(form);
+
+        try {
+            const response = await fetch(form.action, {
+                method: "POST",
+                body: formData,
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+                messageBox.textContent = "تم إرسال رسالتك بنجاح، شكرًا لتواصلك مع VEXO.";
+                messageBox.classList.add("success");
+                form.reset();
+            } else {
+                throw new Error(result.message || "حدث خطأ أثناء الإرسال");
+            }
+        } catch (error) {
+            messageBox.textContent = "تعذر إرسال الرسالة حاليًا. تأكد من تشغيل الموقع عبر Live Server وحاول مرة أخرى.";
+            messageBox.classList.add("error");
+        } finally {
+            submitButton.disabled = false;
+            submitButton.innerHTML = originalText;
+        }
+    });
+});
+</script>
+
+</body>
+</html>
